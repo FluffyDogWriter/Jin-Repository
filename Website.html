@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jin - Portfolio</title>
+    <link rel="stylesheet" href="Website.css">
+    <script src="Website.js"></script>
+    <!-- Adding Style -->
+  <style>
+    /* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    text-align: center;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #333;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+header h1 {
+    font-size: 24px;
+    color: cyan;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Hero Section */
+#hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #000428, #004e92);
+}
+
+#hero h2 {
+    font-size: 36px;
+}
+
+#hero span {
+    color: cyan;
+}
+
+.btn {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background: cyan;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* About Section */
+#about, #projects, #contact {
+    padding: 60px 20px;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.project {
+    background: #444;
+    padding: 20px;
+    border-radius: 8px;
+    width: 200px;
+}
+
+/* Contact Form */
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 50%;
+    margin: auto;
+}
+
+input, textarea {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: cyan;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    padding: 20px;
+    background: #222;
+}
+  </style>
+  <script>
+        function openCalculator() {
+        window.open("Calculator.html", "_blank");
+}
+        function openChatbot() {
+         window.open("chatbot.html", "_blank");
+}
+         document.getElementById("contact-form").addEventListener("submit", function(event) {
+          event.preventDefault();
+          alert("Message Sent! I'll get back to you soon.");
+    
+});
+  </script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h1>Jin</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <h2>Hi, I'm <span>Jin</span></h2>
+        <p>Aspiring Developer | Innovator | Creator</p>
+        <a href="#projects" class="btn">View Projects</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a passionate developer who loves coding and building amazing things. I specialize in web development, AI, and software engineering.</p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project-container">
+            <div class="project" onclick="openChatbot()">
+                <h3>ChatBot</h3>
+                <p>A offline, which can do easy conversation and time pass.</p>
+            </div>
+            <div class="project" onclick="openCalculator()">
+    <h3>Calculator</h3>
+    <p>A Calculator which can be used for basic equations.</p>
+</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Jin. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
